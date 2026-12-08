@@ -1,6 +1,7 @@
 "use client";
 import React, { useState, useEffect } from 'react';
 import './token.css';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../../components/Amendments';
 
 const TokenPage: React.FC = () => {
   const [devSidebarCollapsed, setDevSidebarCollapsed] = useState(() => {
@@ -46,6 +47,7 @@ const TokenPage: React.FC = () => {
     <div className="App">
       <div className={`token-page ${!isMobile && !devSidebarCollapsed ? 'with-sidebar-expanded' : ''} ${!isMobile && devSidebarCollapsed ? 'with-sidebar-collapsed' : ''}`}>
         <div className="token-container">
+          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
           {/* Hero Section */}
           <section className="token-hero">
             <h1><span style={{color: '#ffffff'}}>The</span> Bitcoin 3D <span style={{color: '#ffffff'}}>Token</span></h1>
@@ -96,11 +98,11 @@ const TokenPage: React.FC = () => {
                   animators, and developers who contribute meaningful work that gets merged into production
                 </li>
                 <li>
-                  <strong>Revenue Sharing:</strong> Bitcoin 3D Corporation intends to distribute 
-                  dividends to token holders from marketplace fees, exchange commissions, and subscription revenues
+                  <del><strong>Revenue Sharing:</strong> Bitcoin 3D Corporation intends to distribute 
+                  dividends to token holders from marketplace fees, exchange commissions, and subscription revenues</del> <AmendmentMark n={1} />
                 </li>
                 <li>
-                  <strong>Creation = Ownership:</strong> Build 3D assets, receive tokens, share in platform success
+                  <del><strong>Creation = Ownership:</strong> Build 3D assets, receive tokens, share in platform success</del> <AmendmentMark n={1} />
                 </li>
                 <li>
                   <strong>Transparent Allocation:</strong> All token grants are recorded on-chain via BSV blockchain
@@ -124,8 +126,8 @@ const TokenPage: React.FC = () => {
                   capital raising. $B3D tokens are rewards for contribution, not investment instruments
                 </li>
                 <li>
-                  <strong>Future Equity:</strong> Bitcoin 3D Corporation may incorporate and offer 
-                  regulated equity shares separately from the token system
+                  <del><strong>Future Equity:</strong> Bitcoin 3D Corporation may incorporate and offer 
+                  regulated equity shares separately from the token system</del> <AmendmentMark n={2} />
                 </li>
               </ul>
             </div>
@@ -192,7 +194,7 @@ const TokenPage: React.FC = () => {
                     <span className="arrow">→</span>
                   </div>
                   <div className="flow-item">
-                    <span>Dividends to $B3D holders</span>
+                    <del><span>Dividends to $B3D holders</span></del> <AmendmentMark n={1} />
                     <span className="arrow">→</span>
                   </div>
                   <div className="flow-item">
@@ -200,8 +202,8 @@ const TokenPage: React.FC = () => {
                   </div>
                 </div>
                 <p style={{textAlign: 'center', marginTop: '20px', fontSize: '14px', color: 'rgba(255, 255, 255, 0.6)'}}>
-                  The Bitcoin 3D Exchange enables creators to tokenize, sell shares, and trade their 3D work,
-                  generating platform fees that contribute to the ecosystem's sustainability.
+                  <del>The Bitcoin 3D Exchange enables creators to tokenize, sell shares, and trade their 3D work,
+                  generating platform fees that contribute to the ecosystem's sustainability.</del> <AmendmentMark n={1} />
                 </p>
               </div>
             </div>
@@ -353,19 +355,19 @@ const TokenPage: React.FC = () => {
             <h2>Legal & Regulatory Notice</h2>
             <div className="legal-content">
               <p>
-                <strong>Revenue Sharing Model:</strong> The $B3D token is designed to enable revenue 
+                <del><strong>Revenue Sharing Model:</strong> The $B3D token is designed to enable revenue 
                 sharing with 3D creators through dividend distributions. Token holders may receive dividends 
-                based on platform revenues from marketplace sales, subscriptions and exchange fees.
+                based on platform revenues from marketplace sales, subscriptions and exchange fees.</del> <AmendmentMark n={1} />
               </p>
               <p>
-                <strong>Trading & Liquidity:</strong> The $B3D token is intended to be freely tradable 
+                <del><strong>Trading & Liquidity:</strong> The $B3D token is intended to be freely tradable 
                 on the Bitcoin 3D Exchange and associated platforms. We encourage an active secondary 
-                market to provide liquidity and price discovery for creators' work.
+                market to provide liquidity and price discovery for creators' work.</del> <AmendmentMark n={3} />
               </p>
               <p>
-                <strong>$B3DSHARE Fundraising:</strong> Bitcoin 3D Corporation intends to issue $B3DSHARE 
+                <del><strong>$B3DSHARE Fundraising:</strong> Bitcoin 3D Corporation intends to issue $B3DSHARE 
                 tokens as a fundraising mechanism. These tokens will represent participation in the platform's 
-                success and may be offered through appropriate channels.
+                success and may be offered through appropriate channels.</del> <AmendmentMark n={2} />
               </p>
               <p>
                 By participating in the token ecosystem, you acknowledge that token allocation is discretionary, 
